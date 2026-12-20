@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="244" viewBox="0 0 1120 244" role="img" aria-labelledby="title">
+  <title id="title">Finora. Личные финансы для Windows</title>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2=".5">
+      <stop stop-color="#161b58"/>
+      <stop offset=".57" stop-color="#1b399e"/>
+      <stop offset="1" stop-color="#2754ef"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#4fb8ff" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#4fb8ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#5aeeff" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#698aff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#a1dfff" stop-opacity="0"/>
+      <stop offset=".45" stop-color="#89e7ff"/>
+      <stop offset="1" stop-color="#c4fc56"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1120" height="244" rx="28"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1120" height="244" fill="url(#background)"/>
+    <ellipse cx="996" cy="94" rx="420" ry="260" fill="url(#light)"/>
+    <g fill="#e1eeff" fill-opacity=".12">
+      <rect x="637" y="188" width="23" height="80" rx="7"/>
+      <rect x="683" y="157" width="23" height="105" rx="7"/>
+      <rect x="729" y="132" width="23" height="126" rx="7"/>
+      <rect x="775" y="156" width="23" height="104" rx="7"/>
+      <rect x="821" y="134" width="23" height="122" rx="7"/>
+      <rect x="867" y="93" width="23" height="170" rx="7"/>
+      <rect x="913" y="120" width="23" height="140" rx="7"/>
+      <rect x="959" y="96" width="23" height="164" rx="7"/>
+      <rect x="1005" y="62" width="23" height="200" rx="7"/>
+    </g>
+    <path d="M518 215C602 214 606 154 660 158S712 98 754 117S798 148 838 106S882 81 913 94S979 60 1016 46V244H518Z" fill="url(#area)"/>
+    <path d="M518 215C602 214 606 154 660 158S712 98 754 117S798 148 838 106S882 81 913 94S979 60 1016 46" fill="none" stroke="url(#line)" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="1016" cy="46" r="24" fill="#c4fc56" opacity=".19"/>
+    <circle cx="1016" cy="46" r="11" fill="#c4fc56"/>
+    <g transform="translate(57 44) scale(.8)">
+      <rect x="2" y="2" width="124" height="124" rx="32" fill="#2849ee" stroke="#7193ff" stroke-width="2"/>
+      <g fill="none" stroke-linecap="round" stroke-width="16">
+        <path d="M30 90 51 35M59 90 80 35" stroke="#fff"/>
+        <path d="M89 90 99 64" stroke="#c4fc56"/>
+      </g>
+    </g>
+    <g font-family="Segoe UI, system-ui, sans-serif">
+      <text x="179" y="125" font-size="90" font-weight="700" fill="#fff">Finora</text>
+      <text x="60" y="193" font-size="32" font-weight="500" fill="#ecf4ff">Личные финансы для Windows</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="252" height="62" viewBox="0 0 252 62" role="img" aria-labelledby="title">
+  <title id="title">Скачать Portable в ZIP</title>
+  <rect x="0.5" y="0.5" width="251" height="61" rx="18" fill="#e7efff" stroke="#becfff"/>
+  <g stroke="#2141c2" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(18 17)">
+    <path d="M5 8h18v15c0 3-2 4-4 4H9c-2 0-4-1-4-4ZM9 8V1h10v7M11 17h6"/>
+  </g>
+  <g font-family="Segoe UI, system-ui, sans-serif" fill="#172f9e">
+    <text x="59" y="28" font-size="16.5" font-weight="600">Скачать Portable</text>
+    <text x="59" y="46" font-size="13">ZIP · 45 МБ</text>
+  </g>
+</svg>
